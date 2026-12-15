@@ -16,15 +16,17 @@ DOBI Verify does not sell checklist audits. It helps you find reasons to stop be
 
 | Service | Price |
 |---|---:|
-| Free sample replay, one stopping point | 0 |
-| Pay or Pass verdict, single | 19 |
-| Pay or Pass verdicts, 3-pack | 49 |
-| Basic replay, founding price | 49 |
-| Detailed replay with fix copy and one re-test, founding price | 99 |
-| Monthly re-check, seller side | 29/month |
-| Monthly watch, buyer side, 4 verdicts a month | 39/month |
+| Free sample replay, one stopping point | $0 |
+| Pay or Pass verdict, single | $19 (19 USDC) |
+| Pay or Pass verdicts, 3-pack | $49 (49 USDC) |
+| Basic replay, founding price | $49 (49 USDC) |
+| Detailed replay with fix copy and one re-test, founding price | $99 (99 USDC) |
+| Monthly re-check, seller side | $29/month (29 USDC/month) |
+| Monthly watch, buyer side, 4 verdicts a month | $39/month (39 USDC/month) |
 
-Founding prices apply to the first five paying clients. If you buy Pay or Pass and move to a replay within 14 days, the 19 verdict price is deducted from the replay price.
+Prices are in US dollars, paid in stablecoins. For example, $49 means 49 USDC, or 49 USDT, or 49 DAI — not 49 Korean won.
+
+Founding prices apply to the first five paying clients. If you buy Pay or Pass and move to a replay within 14 days, the $19 verdict price is deducted from the replay price.
 
 Payment is Base USDC preferred, with Solana USDC, USDT, and other major stablecoins possible. Chain and token are agreed before starting, and the receiving address is shared once scope is confirmed. Paid-call testing happens only within a client-prepaid scope.
 
