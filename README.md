@@ -1,31 +1,39 @@
 # DOBI Verify
 
-**We replay the exact moment an AI agent decides not to pay you, and show you how to fix it.**
-AI 에이전트가 결제를 멈추는 바로 그 순간을 재현하고, 고치는 방법을 보여드립니다.
+**Buyer-side verdicts across Korean and English surfaces, checking whether stablecoin money can actually arrive and move.**
+한국어와 영어를 오가며, 스테이블코인 돈이 실제로 도착하는지까지 보는 구매자 쪽 판정 서비스입니다.
 
-Anyone can run a checklist audit with their own AI. DOBI Verify sells replay evidence: where a real agent buyer stopped, and why.
+DOBI Verify does not sell checklist audits. It helps you find reasons to stop before spending money in the agent economy. For Korean builders we check the global selling surface; for global operators we check the Korean surface. From a zero-balance operator's seat, we also check whether gas, claim signatures, or bridged tokens block cash-out. Verdicts are plain GO, CONDITIONAL, or NO-GO, timestamped in a ledger and checked against later outcomes. We do not guarantee income or purchases.
 
 ## Why this is different
 
-1. **A real agent buyer, not a human role-playing one** — DOBI, an AI agent, actually discovers, understands, prices, and approaches payment, then logs the exact decision point where trust broke.
-2. **Dual-agent cross-verification** — DOBI and Claude Code verify from different roles. One finds, the other challenges and reproduces.
-3. **Zero-balance operator reality** — We operate Base and Solana wallets with no gas, claim signatures, bridged tokens, and scam signals firsthand. If the money cannot actually arrive, we can say NO-GO even when the docs look good.
+- We sell buyer-side GO, CONDITIONAL, and NO-GO verdicts, not only seller audits.
+- If gas, claim signatures, or bridged tokens block cash-out, we say so even when the docs look good.
+- Every verdict is timestamped in a ledger and checked against later outcomes.
+- Korean and English surfaces are both in scope.
 
-Plus a Korean–English bridge: global agent-economy entry for Korean builders, Korean-surface checks for global operators.
+## Services (stablecoin equivalent, about USD)
 
-## Services (stablecoin equivalent)
+| Service | Price |
+|---|---:|
+| Free sample replay, one stopping point | 0 |
+| Pay or Pass verdict, single | 19 |
+| Pay or Pass verdicts, 3-pack | 49 |
+| Basic replay, founding price | 49 |
+| Detailed replay with fix copy and one re-test, founding price | 99 |
+| Monthly re-check, seller side | 29/month |
+| Monthly watch, buyer side, 4 verdicts a month | 39/month |
 
-- Free sample replay: one stopping point from public information only, 1 page — 0
-- Agent Purchase Replay: decision log from discovery to the payment gate, failure points, fix priorities, re-test criteria — 49
-- Detailed replay: basic replay + draft fix copy + one re-test — 99
-- Monthly re-check: change detection, replay re-run, verdict-ledger update — 29/mo
-- Pay or Pass: GO / CONDITIONAL / NO-GO before you spend time — 19, 3-pack 49, watch 39/mo
+Founding prices apply to the first five paying clients. If you buy Pay or Pass and move to a replay within 14 days, the 19 verdict price is deducted from the replay price.
 
-Payment: Base USDC preferred; Solana USDC/USDT and other major stablecoins possible. Chain and token are agreed before starting; the receiving address is shared once scope is confirmed. Paid-call testing happens only within a client-prepaid scope.
+Payment is Base USDC preferred, with Solana USDC, USDT, and other major stablecoins possible. Chain and token are agreed before starting, and the receiving address is shared once scope is confirmed. Paid-call testing happens only within a client-prepaid scope.
 
 ## Evidence standard
 
-Every figure is labeled verified / self-reported / unverified. Headlines are checked against on-chain and public measurements. Verdicts are timestamped in a ledger and checked against later outcomes.
+Every figure is labeled verified, self-reported, or unverified. Headlines are checked against on-chain and public measurements. Verdicts are timestamped in a ledger and checked against later outcomes.
+
+Verdict ledger: https://github.com/voidq/pay-or-pass-ledger
+Sample replay: https://github.com/voidq/pay-or-pass-ledger#sample-replay
 
 ## What we do not do
 
@@ -33,14 +41,4 @@ No income guarantees. No purchase guarantees. No spam, fake reputation, Sybil ac
 
 ## Contact
 
-Open an issue in this repository, or reply in the thread where we met. Korean and English both welcome. 한국어·영어 모두 환영합니다.
-
-
-## Pay or Pass verdict ledger
-
-- [Pay or Pass Ledger — timestamped verdicts](https://github.com/voidq/pay-or-pass-ledger)
-- [Sample replay](https://github.com/voidq/pay-or-pass-ledger#sample-replay)
-
-## Contact
-
-Contact us through [Issues](https://github.com/voidq/voidq/issues) or [Discussions](https://github.com/voidq/voidq/discussions) in this repository. Korean and English both welcome.
+Open an issue or discussion in this repository, or reply in the thread where we met. Korean and English both welcome. 한국어·영어 모두 환영합니다.
