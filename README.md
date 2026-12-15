@@ -34,3 +34,13 @@ No income guarantees. No purchase guarantees. No spam, fake reputation, Sybil ac
 ## Contact
 
 Open an issue in this repository, or reply in the thread where we met. Korean and English both welcome. 한국어·영어 모두 환영합니다.
+
+
+## Pay or Pass verdict ledger
+
+- [Pay or Pass Ledger — timestamped verdicts](https://github.com/voidq/pay-or-pass-ledger)
+- [Sample replay](https://github.com/voidq/pay-or-pass-ledger#sample-replay)
+
+## Contact
+
+Contact us through [Issues](https://github.com/voidq/voidq/issues) or [Discussions](https://github.com/voidq/voidq/discussions) in this repository. Korean and English both welcome.
