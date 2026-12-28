@@ -44,3 +44,8 @@ No income guarantees. No purchase guarantees. No spam, fake reputation, Sybil ac
 ## Contact
 
 Open an issue or discussion in this repository, or reply in the thread where we met. Korean and English both welcome. 한국어·영어 모두 환영합니다.
+
+
+## Korea Launch Verdict
+
+Translated is not launched. Run the free 2-minute diagnostic for Korean signup, address, phone, consent, and payment drop-off points: https://voidq.github.io/korea-launch-verdict/?utm_source=github&utm_medium=profile&utm_campaign=demand_test_1
